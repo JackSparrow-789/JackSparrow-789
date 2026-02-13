@@ -1,6 +1,7 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Ashwin+Yadav+👋;Data+Analyst+%7C+Full+Stack+Developer;Transforming+Data+into+Insights;Building+Modern+%26+Scalable+Web+Apps+⚡" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&lines=Hi%2C+I%27m+Ashwin+Yadav+👋;Transforming+Data+into+Intelligent+Solutions;-AAI+Models+%7C+Insightful+Dashboards+%7C+Scalable+Applications;Data+Analytics+%7C+AI%2FML+%7C+Full-Stack+Engineering" />
 </h1>
+
 
 <p align="center">
   <img src="https://github.com/Ashwin-1718/Ashwin-1718/blob/main/assets/divider.gif" width="90%">
